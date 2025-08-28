@@ -1,0 +1,28 @@
+grafana-data/
+influxdb-data/
+telegraf-data/
+.env
+# Ignore files with sensitive data
+.env.local
+credentials.ini
+credentials.json
+# Ignore log files
+*.log
+*.out
+# Ignore temporary files
+*.tmp
+*.temp
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+# Ignore IDE/editor specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+# Ignore compiled files
+*.pyc
+__pycache__/
+# Ignore node modules
+node_modules/
+# Ignore build directories
